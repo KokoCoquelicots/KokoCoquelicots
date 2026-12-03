@@ -2,8 +2,6 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Marine%20✦%20KokoCoquelicots&fontSize=40&fontColor=fff&animation=fadeIn&fontAlignY=38&desc=Étudiante%20MMI%20·%20Dev%20Web%20·%20Créative&descAlignY=55&descSize=18)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF6B9D&center=true&vCenter=true&width=600&lines=Bonjour+%F0%9F%8C%B8+moi+c%27est+Marine+!;Étudiante+BUT+MMI+parcours+Dev+Web;Là+où+le+code+rencontre+la+créativité;Fan+de+design%2C+d%27UX+et+de+jeux+vidéo;Je+dessine+aussi+sur+Procreate)](https://git.io/typing-svg)
-
 </div>
 
 ---
